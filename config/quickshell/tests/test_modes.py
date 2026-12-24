@@ -6,7 +6,7 @@ class ModeSpeed(unittest.TestCase):
     def run_mode(self, mode):
         with tempfile.TemporaryDirectory() as d:
             f = Path(d) / "m.json"
-            env = dict(os.environ, IRODORI_MODE_FILE=str(f), IRODORI_NO_HYPR="1", IRODORI_NO_KILL="1")
+            env = dict(os.environ, TINTED_MODE_FILE=str(f), TINTED_NO_HYPR="1", TINTED_NO_KILL="1")
             subprocess.run([sys.executable, str(SCRIPT), "set", mode], env=env, check=True, capture_output=True)
             return json.loads(f.read_text())["overrides"]
 

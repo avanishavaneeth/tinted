@@ -6,7 +6,7 @@ updates its in-memory value optimistically; this script makes the change durable
 
 Nothing here touches Hyprland, the live session, or ~/.config directly: paths are
 derived from this script's location, so a copy of the project in Downloads can be
-tested without affecting an installed shell. IRODORI_PREFS_FILE may be set to
+tested without affecting an installed shell. TINTED_PREFS_FILE may be set to
 override the target file for isolated tests.
 
 Usage:
@@ -58,7 +58,7 @@ FLOAT_KEYS = {"weatherLat": (-90.0, 90.0), "weatherLon": (-180.0, 180.0)}
 
 
 def prefs_path() -> Path:
-    override = os.environ.get("IRODORI_PREFS_FILE")
+    override = os.environ.get("TINTED_PREFS_FILE")
     return Path(override).expanduser() if override else SHELL_DIR / "preferences.json"
 
 
@@ -69,7 +69,7 @@ SECRET_KEYS = ("weatherKey_openweathermap", "weatherKey_weatherapi")
 
 
 def secrets_path() -> Path:
-    override = os.environ.get("IRODORI_SECRETS_FILE")
+    override = os.environ.get("TINTED_SECRETS_FILE")
     return Path(override).expanduser() if override else SHELL_DIR / "secrets.json"
 
 
@@ -123,9 +123,9 @@ def secret_main(args: argparse.Namespace) -> int:
         print("cleared {}".format(args.key))
         return 0
     # set: the value comes from the environment so it never shows up in `ps`
-    value = os.environ.get("IRODORI_SECRET_VALUE", "").strip()
+    value = os.environ.get("TINTED_SECRET_VALUE", "").strip()
     if not value:
-        fail("no value given (set IRODORI_SECRET_VALUE)")
+        fail("no value given (set TINTED_SECRET_VALUE)")
     if len(value) > 200 or any(c.isspace() for c in value) or not value.isprintable():
         fail("that does not look like an API key (no spaces, up to 200 characters)")
     data[args.key] = value

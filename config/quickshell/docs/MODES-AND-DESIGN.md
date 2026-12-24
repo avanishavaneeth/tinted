@@ -29,7 +29,7 @@ Super+Shift+B starts / pauses the timer from anywhere; `qs ipc call focushub tab
 | Page | What it does |
 |---|---|
 | Timer | Eight rounded petals (one per eighth of the stretch, shrinking as time passes) + digits. Presets 25/5, 50/10 and Flow (counts up, you stop it). Lengths are adjustable with the +/- steppers, a label is saved with each session, a desktop notification fires when a stretch ends, and the next one can start by itself. Every focus stretch of a minute or more is logged. |
-| Notes | Type, press Ctrl+Enter: the note is appended as `- HH:MM text` to `<vault>/Irodori/YYYY-MM-DD.md`. "Open Obsidian" jumps to that note via an `obsidian://` link. |
+| Notes | Type, press Ctrl+Enter: the note is appended as `- HH:MM text` to `<vault>/Tinted/YYYY-MM-DD.md`. "Open Obsidian" jumps to that note via an `obsidian://` link. |
 | Files | One search pill: file names (and text inside with "In text") across your documents folders, plus the web (`g`, `yt`, `w`, `gh` prefixes, DuckDuckGo otherwise). Recent and Browse views. Only folders listed in `focus.json` and the vault can be browsed or opened. |
 | Stats | Study today / 7 days / streak from the Pomodoro log, a bar per day, and Zen Browser time per site today. The coach raises today's study target when YouTube and social time passes your allowance. |
 Settings live in `focus.json` (created on first use): `vault` (blank = detected from Obsidian), `notesFolder`, `documents`, `dailyGoalMinutes` (120), `entertainmentAllowanceMinutes` (60), `catchUpRatio` (0.5 extra study minute per extra entertainment minute), `maxTargetMinutes` (360), `studyLabels`.

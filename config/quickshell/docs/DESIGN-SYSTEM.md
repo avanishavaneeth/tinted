@@ -1,4 +1,4 @@
-# Irodori design system (as implemented)
+# Tinted design system (as implemented)
 
 This describes what is in the shell today. Style references only: Google Material 3
 (tokens, tonal surfaces, emphasized motion) and Apple's restrained UI philosophy

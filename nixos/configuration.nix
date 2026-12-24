@@ -64,7 +64,7 @@ in
   programs.fish.enable = true;
   programs.fish.loginShellInit = ''
     if test (tty) = /dev/tty1
-      exec Hyprland
+      exec start-hyprland
     end
   '';
 

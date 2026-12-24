@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""OBS Studio status for the Irodori bar.
+"""OBS Studio status for the Tinted bar.
 
 Detects whether OBS is running and, when the WebSocket plugin is available and
 configured, reports recording / streaming / virtual-camera activity.

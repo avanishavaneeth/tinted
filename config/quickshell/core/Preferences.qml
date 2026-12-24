@@ -207,7 +207,7 @@ Singleton {
     function _pumpSecret() {
         if (secretJob.running || root._secretQ.length === 0) return
         const job = root._secretQ.shift()
-        secretJob.environment = ({ "IRODORI_SECRET_VALUE": job[1] })
+        secretJob.environment = ({ "TINTED_SECRET_VALUE": job[1] })
         secretJob.command = ["python3", root.prefsScript, "secret", job[1] === "" ? "clear" : "set", job[0]]
         secretJob.running = true
     }

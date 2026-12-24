@@ -1,7 +1,7 @@
 import QtQuick
 import "../core"
 
-// Bioma-inspired lock composition for Irodori.
+// Bioma-inspired lock composition for Tinted.
 // Keep the interface deliberately still: no pulsing, scaling, colour cycling,
 // expanding tiles, shakes, fades, or animated transitions.
 Item {

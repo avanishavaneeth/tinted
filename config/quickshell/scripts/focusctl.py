@@ -15,14 +15,14 @@ Everything prints one JSON document on stdout, so QML just parses it.
   focusctl.py open PATH                   open a file or folder with xdg-open
   focusctl.py screen                      Zen-browser screen time only
 
-Data lives in ~/.local/state/irodori-focus/ (sessions.jsonl). Settings live in
+Data lives in ~/.local/state/tinted-focus/ (sessions.jsonl). Settings live in
 ~/.config/quickshell/focus.json (created on first use, never overwritten). Overrides for tests:
 
-  IRODORI_FOCUS_DIR     alternate state directory
-  IRODORI_FOCUS_CONFIG  alternate focus.json
-  IRODORI_ZEN_DB        a places.sqlite to read instead of searching ~/.zen
-  IRODORI_NO_OPEN=1     never spawn xdg-open (prints what it would open)
-  IRODORI_NOW           ISO timestamp used as "now" (tests)
+  TINTED_FOCUS_DIR     alternate state directory
+  TINTED_FOCUS_CONFIG  alternate focus.json
+  TINTED_ZEN_DB        a places.sqlite to read instead of searching ~/.zen
+  TINTED_NO_OPEN=1     never spawn xdg-open (prints what it would open)
+  TINTED_NOW           ISO timestamp used as "now" (tests)
 
 Nothing here ever deletes or edits a file you own, except appending to the Obsidian daily note
 that this script creates itself.
@@ -49,7 +49,7 @@ SHELL_DIR = SCRIPT_DIR.parent
 
 DEFAULT_CONFIG: dict[str, Any] = {
     "vault": "",                       # empty = auto-detect from Obsidian's own config
-    "notesFolder": "Irodori",          # folder inside the vault that receives quick notes
+    "notesFolder": "Tinted",          # folder inside the vault that receives quick notes
     "documents": [str(HOME / "Documents")],
     "dailyGoalMinutes": 120,           # study target for a day
     "entertainmentAllowanceMinutes": 60,
@@ -79,18 +79,18 @@ TEXT_EXT = {".md", ".txt", ".org", ".rst", ".tex", ".py", ".js", ".ts", ".c", ".
 
 # ------------------------------------------------------------------ helpers
 def now() -> dt.datetime:
-    raw = os.environ.get("IRODORI_NOW")
+    raw = os.environ.get("TINTED_NOW")
     return dt.datetime.fromisoformat(raw) if raw else dt.datetime.now()
 
 
 def state_dir() -> Path:
-    p = Path(os.environ.get("IRODORI_FOCUS_DIR", HOME / ".local" / "state" / "irodori-focus"))
+    p = Path(os.environ.get("TINTED_FOCUS_DIR", HOME / ".local" / "state" / "tinted-focus"))
     p.mkdir(parents=True, exist_ok=True)
     return p
 
 
 def config_path() -> Path:
-    return Path(os.environ.get("IRODORI_FOCUS_CONFIG", SHELL_DIR / "focus.json"))
+    return Path(os.environ.get("TINTED_FOCUS_CONFIG", SHELL_DIR / "focus.json"))
 
 
 def load_config() -> dict[str, Any]:
@@ -123,7 +123,7 @@ def fail(msg: str, code: int = 1) -> None:
 
 
 def open_path(target: str) -> dict[str, Any]:
-    if os.environ.get("IRODORI_NO_OPEN"):
+    if os.environ.get("TINTED_NO_OPEN"):
         return {"ok": True, "opened": target, "dryRun": True}
     try:
         subprocess.Popen(["xdg-open", target], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
@@ -174,7 +174,7 @@ def cmd_log(args: argparse.Namespace) -> None:
 
 # ------------------------------------------------------------------ Zen browser screen time
 def find_zen_db() -> Path | None:
-    override = os.environ.get("IRODORI_ZEN_DB")
+    override = os.environ.get("TINTED_ZEN_DB")
     if override:
         p = Path(override).expanduser()
         return p if p.exists() else None
@@ -226,7 +226,7 @@ def screen_time(cfg: dict[str, Any], days: int = 7) -> dict[str, Any]:
         return dict(base, reason="Zen history (places.sqlite) not found", today=[], days=[], todayMinutes={})
     cap = max(1, int(cfg["browserVisitCapMinutes"])) * 60
     since = now().replace(hour=0, minute=0, second=0, microsecond=0) - dt.timedelta(days=days - 1)
-    tmpdir = tempfile.mkdtemp(prefix="irodori-places-")
+    tmpdir = tempfile.mkdtemp(prefix="tinted-places-")
     try:  # Zen keeps the db locked while it runs: read a private copy (plus WAL if present)
         for suffix in ("", "-wal"):
             src = Path(str(db) + suffix)
@@ -397,7 +397,7 @@ def cmd_note_add(args: argparse.Namespace, cfg: dict[str, Any]) -> None:
     new = not path.exists()
     with path.open("a", encoding="utf-8") as fh:
         if new:
-            fh.write("---\ncreated: {}\ntags: [irodori, quick-notes]\n---\n# {}\n\n".format(now().isoformat(timespec="seconds"), now().date().isoformat()))
+            fh.write("---\ncreated: {}\ntags: [tinted, quick-notes]\n---\n# {}\n\n".format(now().isoformat(timespec="seconds"), now().date().isoformat()))
         fh.write(bullet + "\n")
     emit({"ok": True, "file": str(path), "vault": vault.name, "created": new})
 

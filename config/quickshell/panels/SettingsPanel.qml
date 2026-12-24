@@ -934,8 +934,8 @@ Scope {
                                     }
                                 }
                                 SettingsRow {
-                                    title: "Arch logo"
-                                    desc: "The Arch Linux launcher logo only"
+                                    title: "Distro logo"
+                                    desc: "The Nix snowflake launcher logo only"
                                     SettingsSlider {
                                         value: BarSettings.archScale
                                         from: 0.7; to: 1.5; step: 0.05; decimals: 0

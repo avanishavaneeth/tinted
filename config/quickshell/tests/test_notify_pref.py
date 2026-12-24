@@ -9,7 +9,7 @@ class NotifyPrefTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.file = Path(self.tmp.name) / "preferences.json"
-        self.env = dict(os.environ, IRODORI_PREFS_FILE=str(self.file))
+        self.env = dict(os.environ, TINTED_PREFS_FILE=str(self.file))
 
     def tearDown(self):
         self.tmp.cleanup()

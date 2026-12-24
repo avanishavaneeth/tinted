@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""modectl.py -- the three desktop modes for Irodori / OpenCloud.
+"""modectl.py -- the three desktop modes for Tinted / OpenCloud.
 
 Modes are temporary overrides, not saved settings. Saved files (bar.json, theme.json,
 settings.json, look.lua, settings.lua, preferences.json) are never written by this script.
@@ -22,9 +22,9 @@ mode-state.json. They are stopped with `pkill -x`, nothing is ever restarted or 
 Paths are derived from this script's location, so testing a copy in Downloads
 does not touch an installed shell. Overrides:
 
-  IRODORI_MODE_FILE   alternate mode-state.json (for isolated tests)
-  IRODORI_NO_HYPR=1   skip all hyprctl calls (static testing)
-  IRODORI_NO_KILL=1   skip stopping programs when entering focus (static testing)
+  TINTED_MODE_FILE   alternate mode-state.json (for isolated tests)
+  TINTED_NO_HYPR=1   skip all hyprctl calls (static testing)
+  TINTED_NO_KILL=1   skip stopping programs when entering focus (static testing)
 
 Usage:
   modectl.py status
@@ -101,12 +101,12 @@ HYPR_OPTIONS = tuple(dict.fromkeys(k for p in PROFILES.values() for k in p["hypr
 
 
 def mode_path() -> Path:
-    override = os.environ.get("IRODORI_MODE_FILE")
+    override = os.environ.get("TINTED_MODE_FILE")
     return Path(override).expanduser() if override else SHELL_DIR / "mode-state.json"
 
 
 def no_hypr() -> bool:
-    return os.environ.get("IRODORI_NO_HYPR", "").strip().lower() in ("1", "true", "yes")
+    return os.environ.get("TINTED_NO_HYPR", "").strip().lower() in ("1", "true", "yes")
 
 
 def fail(message: str) -> None:
@@ -220,7 +220,7 @@ def stop_list(name: str) -> list[str]:
 def stop_programs(names: list[str]) -> list[str]:
     """pkill -x each name. Returns the ones that were running and got stopped."""
     stopped: list[str] = []
-    if os.environ.get("IRODORI_NO_KILL", "").strip().lower() in ("1", "true", "yes"):
+    if os.environ.get("TINTED_NO_KILL", "").strip().lower() in ("1", "true", "yes"):
         return stopped
     for name in names:
         try:

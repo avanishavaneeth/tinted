@@ -1,4 +1,4 @@
-// M3.qml - the Irodori design system: the ONE place that defines Material 3 tokens.
+// M3.qml - the Tinted design system: the ONE place that defines Material 3 tokens.
 //
 // Aesthetic: Google Material 3 (tonal surfaces, dynamic colour, expressive shapes and
 // type scale, clear state layers) with Apple-style restraint (soft depth, generous

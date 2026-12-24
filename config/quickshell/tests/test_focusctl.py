@@ -20,8 +20,8 @@ class FocusCtl(unittest.TestCase):
         for i in range(30):   # 30 visits, 8 minutes apart = 240 min of YouTube
             con.execute("insert into moz_historyvisits(place_id,visit_date) values(1,?)", (int((base + dt.timedelta(minutes=8 * i)).timestamp() * 1e6),))
         con.commit(); con.close()
-        self.env = dict(os.environ, IRODORI_FOCUS_DIR=str(self.tmp / "state"), IRODORI_FOCUS_CONFIG=str(self.tmp / "focus.json"),
-                        IRODORI_ZEN_DB=str(self.tmp / "places.sqlite"), IRODORI_NOW="2026-12-20T15:00:00", IRODORI_NO_OPEN="1")
+        self.env = dict(os.environ, TINTED_FOCUS_DIR=str(self.tmp / "state"), TINTED_FOCUS_CONFIG=str(self.tmp / "focus.json"),
+                        TINTED_ZEN_DB=str(self.tmp / "places.sqlite"), TINTED_NOW="2026-12-20T15:00:00", TINTED_NO_OPEN="1")
 
     def run_cmd(self, *args, env=None):
         out = subprocess.run([sys.executable, str(SCRIPT), *args], env=env or self.env, capture_output=True, text=True)
@@ -47,7 +47,7 @@ class FocusCtl(unittest.TestCase):
         self.assertIn("YouTube", c["message"])
 
     def test_coach_without_history(self):
-        env = dict(self.env, IRODORI_ZEN_DB=str(self.tmp / "missing.sqlite"))
+        env = dict(self.env, TINTED_ZEN_DB=str(self.tmp / "missing.sqlite"))
         c = self.run_cmd("stats", env=env)["coach"]
         self.assertEqual(c["targetMinutes"], 120)
 

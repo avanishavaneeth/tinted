@@ -1,4 +1,4 @@
-# Irodori quickshell
+# Tinted quickshell
 
 ```
 shell.qml        entry point: loads every panel (each behind a Settings switch)

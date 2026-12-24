@@ -1,4 +1,4 @@
-# Irodori - fish shell
+# Tinted - fish shell
 # Optional tools are guarded so a fresh install never prints errors.
 
 set -g fish_greeting

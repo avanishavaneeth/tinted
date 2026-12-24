@@ -29,7 +29,7 @@ Singleton {
     readonly property alias workspaceStyle: a.workspaceStyle
     // Independent per-widget scales (0.7 .. 1.5, 1.0 = default) for the Spacious bar.
     readonly property alias wsScale: a.wsScale           // workspace indicators
-    readonly property alias archScale: a.archScale       // Arch logo
+    readonly property alias archScale: a.archScale       // Nix logo
     readonly property alias clockScale: a.clockScale     // clock / time text
     readonly property alias weatherScale: a.weatherScale // weather icon + temperature
     readonly property alias obsScale: a.obsScale         // OBS indicator text

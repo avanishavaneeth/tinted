@@ -7,7 +7,7 @@ class RofiBlur(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             for name, data in (("bar.json", bar), ("preferences.json", prefs), ("mode-state.json", mode)):
                 if data is not None: Path(d, name).write_text(json.dumps(data))
-            env = dict(os.environ, IRODORI_SHELL_DIR=d, ROFI_BLUR_DRY="1", XDG_CONFIG_HOME=d)
+            env = dict(os.environ, TINTED_SHELL_DIR=d, ROFI_BLUR_DRY="1", XDG_CONFIG_HOME=d)
             return subprocess.run(["bash", str(SCRIPT), cmd], env=env, capture_output=True, text=True).stdout
 
     def test_blur_on_follows_setting(self):

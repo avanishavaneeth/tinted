@@ -1,4 +1,4 @@
-# Irodori keyboard map
+# Tinted keyboard map
 
 `Super` is the Windows/Super key. The keymap is in `hypr/config/keybindings.lua`.
 
@@ -19,7 +19,7 @@
 | `Super + X` | Region screenshot |
 | `Super + I` | Lock screen |
 
-## Irodori panels and modes
+## Tinted panels and modes
 
 | Shortcut | Action |
 |---|---|

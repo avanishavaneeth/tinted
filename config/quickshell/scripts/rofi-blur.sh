@@ -15,10 +15,10 @@
 # shows up the next time Rofi opens. Only the layer rule for the namespace "rofi" is touched;
 # Hyprland's global blur and window rules are never changed.
 #
-# Test / dry-run:  IRODORI_SHELL_DIR=/path/to/quickshell  ROFI_BLUR_DRY=1 rofi-blur.sh apply
+# Test / dry-run:  TINTED_SHELL_DIR=/path/to/quickshell  ROFI_BLUR_DRY=1 rofi-blur.sh apply
 set -u
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-SHELL_DIR="${IRODORI_SHELL_DIR:-$(dirname "$HERE")}"
+SHELL_DIR="${TINTED_SHELL_DIR:-$(dirname "$HERE")}"
 ROFI_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/rofi"
 NS='^rofi$'
 
