@@ -42,4 +42,13 @@ in
 
   programs.fish.enable = true;
   programs.home-manager.enable = true;
+
+  # Keep only the 5 newest Home Manager generations. Runs on every
+  # switch, so there is nothing to remember: old ones are trimmed
+  # automatically, the same way the boot menu is capped to 3 system
+  # generations in nixos/configuration.nix.
+  home.activation.trimGenerations = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
+    $DRY_RUN_CMD /run/current-system/sw/bin/nix-env --delete-generations +5 \
+      --profile /nix/var/nix/profiles/per-user/mello/home-manager || true
+  '';
 }
