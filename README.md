@@ -62,3 +62,25 @@ Spotify setup is in [SPICETIFY.md](SPICETIFY.md).
 sudo nixos-rebuild switch --flake ~/tinted#tint   # apply system changes
 ~/tinted/sync.sh "what changed"                   # save to GitHub
 ```
+
+## Spotify and Spicetify
+
+The packages are already in the NixOS config. After installing Tinted:
+
+1. Pick a wallpaper with Super+W.
+2. Run `./spotify-setup.sh` to install Spotify.
+3. Open Spotify, log in, wait a minute, then close it.
+4. Run `./spotify-setup.sh` again to apply the theme.
+
+Optional Marketplace:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/spicetify/marketplace/main/resources/install.sh | sh
+```
+
+To get your wallpaper colours back after installing it:
+
+```sh
+spicetify config current_theme Matugen color_scheme matugen
+spicetify apply
+```
