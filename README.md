@@ -30,9 +30,8 @@
 2. Clone and build:
 
 ```sh
-nix-shell -p git gh
-gh auth login
-gh repo clone tinted
+nix-shell -p git
+git clone https://github.com/avanishavaneeth/tinted.git
 cd tinted
 cp /etc/nixos/hardware-configuration.nix nixos/
 git add -A
