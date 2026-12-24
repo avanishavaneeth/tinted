@@ -1,2 +1,2 @@
-active = "rgba(9ed66dee)"
-inactive= "rgba(11140daa)"
+active = "rgba(ffade2ee)"
+inactive= "rgba(191116aa)"

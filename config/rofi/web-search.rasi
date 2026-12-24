@@ -10,7 +10,7 @@
 window {
     width: 380px;
     border: 0px;
-    border-radius: 10px;
+    border-radius: 5px;
     background-color: @bg-col;
 }
 
@@ -24,7 +24,7 @@ inputbar {
     children: [ prompt, entry ];
     spacing: 8px;
     padding: 8px 10px;
-    border-radius: 7px;
+    border-radius: 4px;
     background-color: transparent;
 }
 

@@ -3,10 +3,9 @@
 # Tinted: NixOS configuration
 # Rebuild:  sudo nixos-rebuild switch --flake ~/tinted#tint
 #
-# 1. Basics        4. Desktop        7. Spotify and Spicetify
-# 2. Boot          5. Services       8. Packages
-# 3. User          6. Environment    9. Fonts
-
+# 1. Basics        4. Desktop         7. Packages
+# # 2. Boot          5. Services       8. Fonts
+# # 3. User          6. Environment   
 let
   user = "mello";
 
@@ -75,6 +74,14 @@ in
   programs.hyprlock.enable = true;
   programs.kdeconnect.enable = true;
   programs.nix-ld.enable = true;
+  programs.obs-studio ={
+    enable = true;
+    plugins = with pkgs.obs-studio-plugins; [
+      wlrobs
+      obs-pipewire-audio-capture
+      obs-vkcapture
+    ];
+  };
 
   programs.dconf = {
     enable = true;
@@ -157,29 +164,9 @@ in
     "/share/icons"
   ];
 
-  ##########  7. Spotify and Spicetify  ##########
-  #
-  # Spotify comes from Flatpak, because Spicetify cannot change the Nix store.
-  # Needs: services.flatpak.enable (section 5) and spicetify-cli (section 8).
-  #
-  #   1. Pick a wallpaper with Super+W
-  #   2. Run:  ~/tinted/spotify-setup.sh
-  #   3. Open Spotify (flatpak run com.spotify.Client), log in, wait, close it
-  #   4. Run:  ~/tinted/spotify-setup.sh   (again)
-  #
-  # Optional Marketplace:
-  #   curl -fsSL https://raw.githubusercontent.com/spicetify/marketplace/main/resources/install.sh | sh
-  # Wallpaper colours again afterwards:
-  #   spicetify config current_theme Matugen color_scheme matugen
-  #   spicetify apply
-  # After Spotify updates:
-  #   flatpak update
-  #   spicetify backup apply
-
-  ##########  8. Packages: add new ones here  ##########
-
+  ##########  7. Packages  ##########
   nixpkgs.config.allowUnfreePredicate = p:
-    builtins.elem (lib.getName p) [ "apple_cursor" ];
+    builtins.elem (lib.getName p) [ "apple_cursor" "obsidian" ];
 
   environment.systemPackages = with pkgs; [
     # Shell, theming, wallpaper
@@ -200,13 +187,13 @@ in
 
     # Applications
     kitty rofi nautilus yazi neovim btop cava lsd starship pokemon-colorscripts
-    fastfetch spicetify-cli
+    fastfetch spicetify-cli obsidian
 
     # Development
     git gh lazygit gcc gnumake unzip nodejs ripgrep fd
   ];
 
-  ##########  9. Fonts  ##########
+  ##########  8. Fonts  ##########
 
   fonts.packages = with pkgs; [
     nerd-fonts.jetbrains-mono

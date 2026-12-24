@@ -3,6 +3,6 @@
 -- Loaded last from hyprland.lua so these win over look.lua.
 hl.config({
   decoration = {
-    rounding = 12,
+    rounding = 18,
   },
 })

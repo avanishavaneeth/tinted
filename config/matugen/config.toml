@@ -35,7 +35,7 @@ output_path = "~/.config/btop/themes/matugen.theme"
 
 [templates.obsidian]
 input_path = '~/.config/matugen/templates/obsidian.css'
-output_path = '~/Documents/notes/study/.obsidian/snippets/matugen.css'
+output_path = '~/Documents/notes/study/note/.obsidian/snippets/matugen.css'
 
 [templates.kvantum_config]
 input_path = '~/.config/matugen/templates/kvantum.kvconfig'

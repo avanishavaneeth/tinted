@@ -4,19 +4,19 @@
   },
   "_comment": "mode: custom = use 'colors'; wallpaper = follow Matugen except keys in 'pinned'. Easiest to change with scripts/themectl.py.",
   "mode": "wallpaper",
-  "preset": "sakura",
+  "preset": "forest",
   "pinned": [],
   "colors": {
-    "bg": "#1f1117",
-    "fg": "#fbdde8",
-    "label": "#fbdde8",
-    "label2": "#b08b99",
-    "onWallAccent": "#ff9ec4",
-    "fill2": "#170a10",
-    "fill3": "#2e1b24",
-    "hairline": "#b08b99",
-    "surface2": "#3a2430",
-    "notchColor": "#ff9ec4",
+    "bg": "#0f1a12",
+    "fg": "#dcefd9",
+    "label": "#dcefd9",
+    "label2": "#8aa38b",
+    "onWallAccent": "#8fdc8a",
+    "fill2": "#0a120c",
+    "fill3": "#18271b",
+    "hairline": "#8aa38b",
+    "surface2": "#203324",
+    "notchColor": "#8fdc8a",
     "danger": "#e5484d",
     "warning": "#f2802a",
     "dangerSoft": "#ff8a80",
@@ -139,7 +139,7 @@
     }
   },
   "shape": {
-    "name": "default",
-    "scale": 1.0
+    "name": "soft",
+    "scale": 0.5
   }
 }

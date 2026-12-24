@@ -1,13 +1,13 @@
 {
-  "bg": "#11140d",
-  "fg": "#e1e4d8",
-  "label": "#e1e4d8",
-  "label2": "#8c9382",
-  "onWallAccent": "#9ed66d",
-  "fill2": "#0c0f09",
-  "fill3": "#1d2119",
-  "hairline": "#8c9382",
-  "surface2": "#282b23",
-  "notchColor": "#9ed66d",
+  "bg": "#191116",
+  "fg": "#efdee5",
+  "label": "#efdee5",
+  "label2": "#a08b96",
+  "onWallAccent": "#ffade2",
+  "fill2": "#140c11",
+  "fill3": "#261d22",
+  "hairline": "#a08b96",
+  "surface2": "#31272d",
+  "notchColor": "#ffade2",
   "danger": "#ffb4ab"
 }

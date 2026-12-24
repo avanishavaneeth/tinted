@@ -1,9 +1,9 @@
 * {
-    bg-col:         #11140d;
-    bg-col-light:   #1d2119;
-    border-col:     #8c9382;
-    selected-col:   #4d7f20;
-    fg-col:         #e1e4d8;
-    fg-muted:       #c2c9b6;
-    highlight-col:  #ffffff;
+    bg-col:         #191116;
+    bg-col-light:   #261d22;
+    border-col:     #a08b96;
+    selected-col:   #86226f;
+    fg-col:         #efdee5;
+    fg-muted:       #d7c0cc;
+    highlight-col:  #ffe3f1;
 }
