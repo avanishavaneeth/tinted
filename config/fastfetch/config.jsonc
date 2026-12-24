@@ -1,5 +1,5 @@
 {
-  "logo": { "type": "small" },
+  "logo": { "source": "nixos" },
   "modules": [
     { "type": "title", "format": "{host-name}" },
     "kernel",
