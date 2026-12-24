@@ -1,0 +1,15 @@
+{
+  "logo": { "type": "small" },
+  "modules": [
+    { "type": "title", "format": "{host-name}" },
+    "kernel",
+    "uptime",
+    "packages",
+    "wm",
+    "theme",
+    "icons",
+    "gpu",
+    "memory",
+    "swap"
+  ]
+}

@@ -15,7 +15,7 @@ if [[ ! -f nixos/configuration.nix ]]; then
   cp "$etc/flake.lock" . 2>/dev/null || true
 fi
 
-for d in kitty Kvantum hypr fish cava quickshell rofi qt5ct qt6ct swayosd gtk-3.0 gtk-4.0 matugen; do
+for d in fastfetch kitty Kvantum hypr fish cava quickshell rofi qt5ct qt6ct swayosd gtk-3.0 gtk-4.0 matugen; do
   [[ -d "$conf/$d" ]] || continue
   rm -rf "config/$d"; mkdir -p config
   cp -rL "$conf/$d" "config/$d" || echo "warning: some files in $d were not copied"
