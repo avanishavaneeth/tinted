@@ -1,0 +1,13 @@
+ClipboardPanel ClipboardPanel.qml
+ClockDrawer ClockDrawer.qml
+ConnectionPanel ConnectionPanel.qml
+ModeDial ModeDial.qml
+NotificationCenter NotificationCenter.qml
+PowerMenu PowerMenu.qml
+QuickMenu QuickMenu.qml
+ScreenshotTool ScreenshotTool.qml
+SettingsPanel SettingsPanel.qml
+ShapeDrawer ShapeDrawer.qml
+WallpaperPicker WallpaperPicker.qml
+KdeConnectPanel KdeConnectPanel.qml
+MatugenPanel MatugenPanel.qml

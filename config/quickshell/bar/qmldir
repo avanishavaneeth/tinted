@@ -1,0 +1,5 @@
+Bar Bar.qml
+BarSpawn BarSpawn.qml
+LayoutPopup LayoutPopup.qml
+singleton Weather Weather.qml
+WsGlide WsGlide.qml

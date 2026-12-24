@@ -1,0 +1,13 @@
+{
+  "bg": "{{colors.surface.default.hex}}",
+  "fg": "{{colors.on_surface.default.hex}}",
+  "label": "{{colors.on_surface.default.hex}}",
+  "label2": "{{colors.outline.default.hex}}",
+  "onWallAccent": "{{colors.primary.default.hex}}",
+  "fill2": "{{colors.surface_container_lowest.default.hex}}",
+  "fill3": "{{colors.surface_container.default.hex}}",
+  "hairline": "{{colors.outline.default.hex}}",
+  "surface2": "{{colors.surface_container_high.default.hex}}",
+  "notchColor": "{{colors.primary.default.hex}}",
+  "danger": "{{colors.error.default.hex}}"
+}

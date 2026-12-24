@@ -1,0 +1,51 @@
+[config]
+reload_apps = false
+
+[templates.quickshell]
+input_path = '~/.config/matugen/templates/quickshell-theme.json'
+output_path = '~/.config/quickshell/theme.wallpaper.json'
+
+[templates.rofi]
+input_path = '~/.config/matugen/templates/rofi.rasi'
+output_path = '~/.config/rofi/colors.rasi'
+
+[templates.cava]
+input_path = '~/.config/matugen/templates/cava.conf'
+output_path = '~/.config/cava/config'
+
+[templates.kitty]
+input_path = '~/.config/matugen/templates/kitty.conf'
+output_path = '~/.config/kitty/colors.conf'
+
+[templates.hyprland]
+input_path = '~/.config/matugen/templates/hyprland.lua.template'
+output_path = '~/.config/hypr/config/color.lua'
+
+[templates.hyprlock]
+input_path = '~/.config/matugen/templates/hyprlock.conf'
+output_path = '~/.config/hypr/hyprlock/colors.conf'
+
+[templates.swayosd]
+input_path = '~/.config/matugen/templates/swayosd.css'
+output_path = '~/.config/swayosd/style.css'
+
+[templates.btop]
+input_path = "~/.config/matugen/templates/btop.theme"
+output_path = "~/.config/btop/themes/matugen.theme"
+
+[templates.obsidian]
+input_path = '~/.config/matugen/templates/obsidian.css'
+output_path = '~/Documents/notes/study/.obsidian/snippets/matugen.css'
+
+[templates.kvantum_config]
+input_path = '~/.config/matugen/templates/kvantum.kvconfig'
+output_path = '~/.config/Kvantum/Matugen/Matugen.kvconfig'
+
+[templates.spicetify]
+input_path = '~/.config/matugen/templates/spicetify.ini'
+output_path = '~/.config/spicetify/Themes/Matugen/color.ini'
+
+[templates.kvantum_svg]
+input_path = '~/.config/matugen/templates/kvantum.svg'
+output_path = '~/.config/Kvantum/Matugen/Matugen.svg'
+

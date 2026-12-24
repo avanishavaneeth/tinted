@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "components": {
+    "stage": false
+  },
+  "services": {},
+  "hypr": {
+    "decoration.rounding": 12
+  }
+}

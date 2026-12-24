@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+
+query="${*:-}"
+
+# Show the search prompt when no query is provided
+if [[ -z "$query" ]]; then
+  echo -en "\0prompt\x1f󰖟 \n"
+  echo -en "\0message\x1fType a query and press Enter\n"
+  exit 0
+fi
+
+# Encode the query for a URL
+encoded_query=$(python -c 'import sys, urllib.parse; print(urllib.parse.quote(sys.argv[1]))' "$query")
+
+url="https://duckduckgo.com/?q=${encoded_query}&t=ffab&ia=web"
+
+# Open the search in your default browser
+xdg-open "$url" >/dev/null 2>&1 &
+
+# Exit the script so Rofi can close the mode
+exit 0

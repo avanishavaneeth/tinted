@@ -1,0 +1,17 @@
+[gtk-live-reload]
+mode = "dark"
+
+gtk_theme = "adw-gtk3-dark"
+icon_theme = "Adwaita"
+cursor_theme = "default"
+cursor_size = 24
+
+temp_theme = "Adwaita"
+force_gtk3_toggle = true
+prefer_gsettings_for_gtk3 = true
+backup_enabled = true
+
+generate_gtk3_css = true
+generate_gtk4_css = true
+
+palette_json = "~/.config/quickshell/theme.wallpaper.json"

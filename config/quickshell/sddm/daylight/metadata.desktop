@@ -1,0 +1,16 @@
+[SddmGreeterTheme]
+Name=Daylight
+Description=Daylight - Apple/Material 3 inspired login theme synced with Quickshell wallpaper and colors
+Author=Quickshell project
+Copyright=(c) 2026
+License=GPL-3.0-or-later
+Type=sddm-theme
+Version=1.0
+Website=
+Screenshot=preview.png
+MainScript=Main.qml
+ConfigFile=theme.conf
+TranslationsDirectory=translations
+Theme-Id=daylight
+Theme-API=2.0
+QtVersion=6

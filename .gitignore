@@ -1,0 +1,10 @@
+secrets.json
+preferences.json
+desktop-widgets.json
+pictures/
+bookmarks
+fish_variables
+__pycache__/
+*.bak
+*.bak.*
+result

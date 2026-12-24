@@ -1,0 +1,17 @@
+BatteryGlyph BatteryGlyph.qml
+BatteryWidget BatteryWidget.qml
+CalendarWidget CalendarWidget.qml
+ClockWidget ClockWidget.qml
+DateWidget DateWidget.qml
+DesktopWidgets DesktopWidgets.qml
+MediaWidget MediaWidget.qml
+MusicWidget MusicWidget.qml
+NotesWidget NotesWidget.qml
+PhotoWidget PhotoWidget.qml
+StopwatchWidget StopwatchWidget.qml
+SystemWidget SystemWidget.qml
+
+WeatherCard WeatherCard.qml
+WeatherIcon WeatherIcon.qml
+WorldClockWidget WorldClockWidget.qml
+YearWidget YearWidget.qml

@@ -1,0 +1,145 @@
+{
+  "cursor": {
+    "mode": "accent"
+  },
+  "_comment": "mode: custom = use 'colors'; wallpaper = follow Matugen except keys in 'pinned'. Easiest to change with scripts/themectl.py.",
+  "mode": "wallpaper",
+  "preset": "sakura",
+  "pinned": [],
+  "colors": {
+    "bg": "#1f1117",
+    "fg": "#fbdde8",
+    "label": "#fbdde8",
+    "label2": "#b08b99",
+    "onWallAccent": "#ff9ec4",
+    "fill2": "#170a10",
+    "fill3": "#2e1b24",
+    "hairline": "#b08b99",
+    "surface2": "#3a2430",
+    "notchColor": "#ff9ec4",
+    "danger": "#e5484d",
+    "warning": "#f2802a",
+    "dangerSoft": "#ff8a80",
+    "onDanger": "#ffffff",
+    "shadow": "#000000",
+    "highlight": "#ffffff",
+    "muted": "#888888"
+  },
+  "font": {
+    "family": "JetBrains Mono Nerd Font"
+  },
+  "fadeMs": 260,
+  "pollMs": 5000,
+  "gtk": {
+    "enabled": true,
+    "toggle": true
+  },
+  "icons": {
+    "base": "Papirus-Dark",
+    "name": "Quickshell-Icons",
+    "folderColors": [
+      "#5294e2",
+      "#4877b1"
+    ]
+  },
+  "qt": {
+    "enabled": true,
+    "schemeName": "matugen"
+  },
+  "kde": {
+    "enabled": true,
+    "schemeName": "Quickshell"
+  },
+  "presets": {
+    "ember": {
+      "bg": "#1d1009",
+      "fg": "#f8ddd0",
+      "label": "#f8ddd0",
+      "label2": "#a38c81",
+      "onWallAccent": "#ffb68c",
+      "fill2": "#170b05",
+      "fill3": "#2b1c14",
+      "hairline": "#a38c81",
+      "surface2": "#36271e",
+      "notchColor": "#ffb68c"
+    },
+    "ocean": {
+      "bg": "#0b1620",
+      "fg": "#d8e8f5",
+      "label": "#d8e8f5",
+      "label2": "#7f98ab",
+      "onWallAccent": "#7cc4ff",
+      "fill2": "#07101a",
+      "fill3": "#13232f",
+      "hairline": "#7f98ab",
+      "surface2": "#1b2e3d",
+      "notchColor": "#7cc4ff"
+    },
+    "forest": {
+      "bg": "#0f1a12",
+      "fg": "#dcefd9",
+      "label": "#dcefd9",
+      "label2": "#8aa38b",
+      "onWallAccent": "#8fdc8a",
+      "fill2": "#0a120c",
+      "fill3": "#18271b",
+      "hairline": "#8aa38b",
+      "surface2": "#203324",
+      "notchColor": "#8fdc8a"
+    },
+    "sakura": {
+      "bg": "#1f1117",
+      "fg": "#fbdde8",
+      "label": "#fbdde8",
+      "label2": "#b08b99",
+      "onWallAccent": "#ff9ec4",
+      "fill2": "#170a10",
+      "fill3": "#2e1b24",
+      "hairline": "#b08b99",
+      "surface2": "#3a2430",
+      "notchColor": "#ff9ec4"
+    },
+    "mono": {
+      "bg": "#121212",
+      "fg": "#ececec",
+      "label": "#ececec",
+      "label2": "#8a8a8a",
+      "onWallAccent": "#ffffff",
+      "fill2": "#0b0b0b",
+      "fill3": "#1c1c1c",
+      "hairline": "#8a8a8a",
+      "surface2": "#262626",
+      "notchColor": "#ffffff"
+    },
+    "dracula": {
+      "bg": "#1e1f29",
+      "fg": "#f8f8f2",
+      "label": "#f8f8f2",
+      "label2": "#8b92b8",
+      "onWallAccent": "#bd93f9",
+      "fill2": "#161722",
+      "fill3": "#282a36",
+      "hairline": "#6272a4",
+      "surface2": "#343746",
+      "notchColor": "#bd93f9"
+    },
+    "paper": {
+      "bg": "#f6f1ea",
+      "fg": "#2b2622",
+      "label": "#2b2622",
+      "label2": "#86817c",
+      "onWallAccent": "#c2410c",
+      "fill2": "#faf8f4",
+      "fill3": "#eae5de",
+      "hairline": "#c9c4be",
+      "surface2": "#ded9d2",
+      "notchColor": "#c2410c",
+      "danger": "#b91c1c",
+      "muted": "#6b625a"
+    }
+  },
+  "shape": {
+    "name": "default",
+    "scale": 1.0
+  }
+}

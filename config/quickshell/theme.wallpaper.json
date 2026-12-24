@@ -1,0 +1,13 @@
+{
+  "bg": "#11140d",
+  "fg": "#e1e4d8",
+  "label": "#e1e4d8",
+  "label2": "#8c9382",
+  "onWallAccent": "#9ed66d",
+  "fill2": "#0c0f09",
+  "fill3": "#1d2119",
+  "hairline": "#8c9382",
+  "surface2": "#282b23",
+  "notchColor": "#9ed66d",
+  "danger": "#ffb4ab"
+}

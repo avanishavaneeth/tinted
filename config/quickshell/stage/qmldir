@@ -1,0 +1,4 @@
+LayoutPreview LayoutPreview.qml
+StageThumbnail StageThumbnail.qml
+StageWindow StageWindow.qml
+StageWorkspace StageWorkspace.qml
